@@ -9,4 +9,4 @@
 Hình ảnh kết quả:
 ![web](./assets/anh1.png)
 ![web](./assets/anh2.png)
-![web](./assets/anh3.png)"# bai9.2" 
+![web](./assets/anh3.png)
